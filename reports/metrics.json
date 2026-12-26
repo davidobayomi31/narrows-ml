@@ -1,0 +1,59 @@
+{
+  "Depth rule 2-10 m": {
+    "spatial_auc": 0.6138433515482695,
+    "ci95": [
+      0.5009429400386848,
+      0.725001984126984
+    ],
+    "pr_auc": 0.3744588744588745,
+    "top10_capture": null,
+    "random_split_auc": 0.6138433515482695
+  },
+  "Past-sightings map": {
+    "spatial_auc": 0.4993928354584093,
+    "ci95": [
+      0.2986672794117647,
+      0.6562687629399585
+    ],
+    "pr_auc": 0.3397519753572929,
+    "top10_capture": 0.10185185185185183,
+    "random_split_auc": 0.5877352762598664
+  },
+  "Logistic regression": {
+    "spatial_auc": 0.5506071645415908,
+    "ci95": [
+      0.37020045518207284,
+      0.743161005173193
+    ],
+    "pr_auc": 0.36471635478448705,
+    "top10_capture": 0.2685185185185185,
+    "random_split_auc": 0.533940497874924
+  },
+  "Gradient boosting": {
+    "spatial_auc": 0.5604280510018216,
+    "ci95": [
+      0.3837715509757622,
+      0.7126151315789473
+    ],
+    "pr_auc": 0.3966303165068974,
+    "top10_capture": 0.14814814814814814,
+    "random_split_auc": 0.5696569520340012
+  },
+  "Logistic regression minus Depth rule 2-10 m": [
+    -0.24191819241308152,
+    0.12016000761368002
+  ],
+  "Logistic regression minus Past-sightings map": [
+    -0.21667439663165547,
+    0.35558227465214765
+  ],
+  "Gradient boosting minus Logistic regression": [
+    -0.20951456669624358,
+    0.20765777751262768
+  ],
+  "logistic_weights": {
+    "log_depth": -0.09,
+    "slope_mean": 0.416,
+    "dist_shore_km": -0.375
+  }
+}
